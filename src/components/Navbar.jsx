@@ -1,0 +1,72 @@
+import { useEffect, useState } from "react";
+import { motion } from "framer-motion";
+import { NAV_LINKS, PROFILE } from "../constants";
+import { scrollToSection, useActiveSection } from "../hooks";
+
+const sectionIds = [...NAV_LINKS.map((l) => l.id), "contact"];
+
+export default function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
+  const active = useActiveSection(sectionIds);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // Lock body scroll when the mobile menu is open
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => (document.body.style.overflow = "");
+  }, [open]);
+
+  const go = (id) => {
+    setOpen(false);
+    scrollToSection(id);
+  };
+
+  return (
+    <motion.header
+      className={`nav ${scrolled ? "scrolled" : ""}`}
+      initial={{ y: -80, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.5, ease: "easeOut" }}
+    >
+      <button className="logo" onClick={() => go("home")} aria-label="Go to top">
+        <span className="bracket">{"<"}</span>
+        {PROFILE.firstName}
+        <span className="accent">.{PROFILE.lastName.toLowerCase()}</span>
+        <span className="bracket">{" />"}</span>
+      </button>
+
+      <nav className={`nav-links ${open ? "open" : ""}`}>
+        {NAV_LINKS.map((link, n) => (
+          <button
+            key={link.id}
+            className={`nav-link ${active === link.id ? "active" : ""}`}
+            onClick={() => go(link.id)}
+          >
+            <span className="num">0{n + 1}.</span>
+            {link.label}
+          </button>
+        ))}
+        <button className="btn btn-sm" onClick={() => go("contact")}>
+          Connect
+        </button>
+      </nav>
+
+      <button
+        className={`burger ${open ? "open" : ""}`}
+        aria-label="Toggle menu"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span />
+        <span />
+        <span />
+      </button>
+    </motion.header>
+  );
+}
