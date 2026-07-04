@@ -3,9 +3,9 @@
    ============================================================ */
 
 export const PROFILE = {
-  name: "Your Name",
-  firstName: "Your",
-  lastName: "Name",
+  name: "Utkarsh Gupta",
+  firstName: "Utkarsh",
+  lastName: "Gupta",
   roles: [
     "Full-Stack Engineer",
     "Software Developer",
@@ -92,23 +92,58 @@ export const SKILLS = [
    Copy the template block below for each new repo.
 ------------------------------------------------------------------ */
 export const PROJECTS = [
-  // ---- TEMPLATE: copy this block for each GitHub repo ----
   {
-    title: "Project name",
+    title: "E-Commerce Backend Microservices",
     description:
-      "Short description of what this project does and why it's cool.",
-    tags: ["Tech", "Stack", "Here"],
-    repo: "https://github.com/yourhandle/your-repo",
-    link: "https://github.com/yourhandle/your-repo",
+      "A microservices-based e-commerce backend built in Java — independently deployable services for the core shopping flow, designed for scalability and clean service boundaries.",
+    tags: ["Java", "Spring Boot", "Microservices", "REST"],
+    repo: "https://github.com/codewithuv/E-Commerce-Backend-Microservices-",
+    link: "https://github.com/codewithuv/E-Commerce-Backend-Microservices-",
     accent: "gold",
   },
   {
-    title: "Project name",
+    title: "IntelliDoc OCR Extraction",
     description:
-      "Short description of what this project does and why it's cool.",
-    tags: ["Tech", "Stack", "Here"],
-    repo: "https://github.com/yourhandle/your-repo",
-    link: "https://github.com/yourhandle/your-repo",
+      "Document intelligence tool that extracts structured data from scanned documents using OCR, turning unstructured files into machine-readable output.",
+    tags: ["C#", ".NET", "OCR", "Document AI"],
+    repo: "https://github.com/codewithuv/intellidoc-ocr-extraction",
+    link: "https://github.com/codewithuv/intellidoc-ocr-extraction",
+    accent: "ice",
+  },
+  {
+    title: "Embedding Grounding PoC",
+    description:
+      "A proof-of-concept exploring vector embeddings and grounding for AI retrieval — semantic search over content to ground model responses in real data.",
+    tags: ["C#", ".NET", "Embeddings", "RAG"],
+    repo: "https://github.com/codewithuv/embedding-grounding-poc",
+    link: "https://github.com/codewithuv/embedding-grounding-poc",
+    accent: "gold",
+  },
+  {
+    title: "Hospital Management System",
+    description:
+      "A Java application to manage hospital operations — patient records, appointments, and staff — with a structured backend for day-to-day workflows.",
+    tags: ["Java", "OOP", "JDBC"],
+    repo: "https://github.com/codewithuv/Hospital-management-system",
+    link: "https://github.com/codewithuv/Hospital-management-system",
+    accent: "ice",
+  },
+  {
+    title: "Todo List App",
+    description:
+      "A clean, responsive to-do app for creating, tracking, and completing tasks. Deployed live on Vercel.",
+    tags: ["JavaScript", "CSS", "HTML", "Vercel"],
+    repo: "https://github.com/codewithuv/Todo-List-app-",
+    link: "https://todo-list-app-seven-delta.vercel.app",
+    accent: "gold",
+  },
+  {
+    title: "ML Projects (CODSOFT)",
+    description:
+      "A collection of machine-learning notebooks: Titanic survival prediction, sales forecasting, credit-card fraud detection, and Iris flower classification.",
+    tags: ["Python", "Jupyter", "scikit-learn", "ML"],
+    repo: "https://github.com/codewithuv/CODSOFT1",
+    link: "https://github.com/codewithuv?tab=repositories",
     accent: "ice",
   },
 ];
