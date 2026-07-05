@@ -23,6 +23,12 @@ export default function Projects() {
     <section className="section" id="projects">
       <SectionHeading num="03." title="Selected projects" />
 
+      <p className="projects-intro">
+        All of these are open source — contributions, ideas and pull requests
+        are always welcome. Look for the{" "}
+        <span className="contribute-badge inline">Open to contribute</span> tag.
+      </p>
+
       <div className="projects-grid">
         {PROJECTS.map((p, n) => (
           <motion.article
@@ -41,9 +47,21 @@ export default function Projects() {
                 <a href={p.repo} target="_blank" rel="noreferrer">
                   Code
                 </a>
-                <a href={p.link} target="_blank" rel="noreferrer">
-                  Live ↗
-                </a>
+                {p.link && (
+                  <a href={p.link} target="_blank" rel="noreferrer">
+                    Live ↗
+                  </a>
+                )}
+                {p.openToContribute && (
+                  <a
+                    className="contribute-link"
+                    href={`${p.repo}/fork`}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    🤝 Contribute
+                  </a>
+                )}
               </div>
             </div>
             <h3 className="project-title">{p.title}</h3>
@@ -53,6 +71,9 @@ export default function Projects() {
                 <span key={t}>{t}</span>
               ))}
             </div>
+            {p.openToContribute && (
+              <span className="contribute-badge">Open to contribute</span>
+            )}
           </motion.article>
         ))}
       </div>

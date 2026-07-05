@@ -564,6 +564,13 @@ button {
   gap: 22px;
 }
 
+.projects-intro {
+  color: var(--muted);
+  font-size: 0.95rem;
+  max-width: 640px;
+  margin: -8px 0 26px;
+}
+
 .project {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -617,6 +624,33 @@ button {
 
 .project-links a:hover {
   color: var(--gold);
+}
+
+.contribute-link {
+  color: var(--ice) !important;
+}
+
+.contribute-link:hover {
+  color: var(--gold) !important;
+}
+
+.contribute-badge {
+  align-self: flex-start;
+  margin-top: 16px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--ice);
+  color: var(--ice);
+  background: rgba(120, 200, 255, 0.08);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+}
+
+.contribute-badge.inline {
+  display: inline-block;
+  margin-top: 0;
+  vertical-align: middle;
 }
 
 .project-title {

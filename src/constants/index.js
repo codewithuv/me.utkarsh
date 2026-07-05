@@ -15,15 +15,16 @@ export const PROFILE = {
   tagline:
     "I design and build end-to-end web products — from pixel-perfect interfaces to resilient backend systems that scale.",
   email: "ind.utkarsh10@gmail.com",
-  location: "Seattle, WA",
-  resumeUrl: "#",
+  location: "Noida, India",
+  resumeUrl: "/resume.pdf",
   // Put your photo file in the `public/` folder (e.g. public/profile.jpg)
-  // then reference it here starting with a leading slash.
-  photoUrl: "/profile.jpg",
+  // then change photoUrl to "/profile.jpg". A placeholder is shown until then.
+  photoUrl: "/Image (3).jpg",
 };
 
 export const SOCIALS = [
   { label: "GitHub", url: "https://github.com/codewithuv" },
+  { label: "LinkedIn", url: "https://www.linkedin.com/in/utkarsh-gupta-2005oct10/" },
   { label: "LeetCode", url: "https://leetcode.com/u/codeuv10/" },
 ];
 
@@ -36,13 +37,13 @@ export const NAV_LINKS = [
 ];
 
 export const ABOUT = {
-  p1: "I'm a full-stack engineer with 4+ years of experience shipping production software. I care about clean architecture, fast feedback loops, and interfaces that feel effortless to use.",
+  p1: "I'm a full-stack engineer with 1+ year of experience shipping production software. I care about clean architecture, fast feedback loops, and interfaces that feel effortless to use.",
   p2: "My sweet spot is the seam between frontend and backend — designing APIs that make UI work simple, and UIs that make complex systems feel obvious. Lately I've been deep in real-time systems, edge deployment, and 3D on the web.",
   stats: [
-    { value: "4+", label: "Years experience" },
-    { value: "25+", label: "Projects shipped" },
-    { value: "12", label: "Happy clients" },
-    { value: "99.9%", label: "Uptime maintained" },
+    { value: "1+", label: "Years experience" },
+    { value: "10+", label: "Projects shipped" },
+    { value: "6", label: "Technologies" },
+    { value: "100%", label: "Passion" },
   ],
 };
 
@@ -93,6 +94,46 @@ export const SKILLS = [
 ------------------------------------------------------------------ */
 export const PROJECTS = [
   {
+    title: "Myntra Clone",
+    description:
+      "A stylish and fully functional e-commerce fashion platform inspired by Myntra, offering seamless browsing, filtering, and shopping experiences.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    repo: "https://github.com/codewithuv/myntra-clone",
+    link: "https://codewithuv.github.io/myntra-clone/",
+    accent: "gold",
+    openToContribute: true,
+  },
+  {
+    title: "Travel & Tour Management System",
+    description:
+      "A desktop-based Travel Management System designed to streamline bookings, itineraries, and customer details for hassle-free trip planning and management.",
+    tags: ["Java", "Desktop App", "OOP"],
+    repo: "https://github.com/codewithuv/Travel-Management-System",
+    link: null,
+    accent: "ice",
+    openToContribute: true,
+  },
+  {
+    title: "Diabetes Prediction Model",
+    description:
+      "A machine learning-based diabetes prediction model built using Python, Pandas, NumPy, Scikit-learn, and Streamlit to analyze health metrics and predict diabetes risk accurately.",
+    tags: ["Python", "scikit-learn", "Streamlit", "ML"],
+    repo: "https://github.com/codewithuv/gfg-hackthon",
+    link: "https://drive.google.com/file/d/1TJm_iKP4gQ0zQ95nI3-mJE_UYfwrV0QG/view",
+    accent: "gold",
+    openToContribute: true,
+  },
+  {
+    title: "Smart Water Management System",
+    description:
+      "A responsive and interactive Smart Water Management System that visualizes real-time water data and promotes efficient usage through alerts and insights.",
+    tags: ["JavaScript", "CSS", "HTML"],
+    repo: "https://github.com/codewithuv/Smart-water-management-System/",
+    link: "https://codewithuv.github.io/Smart-water-management-System/",
+    accent: "ice",
+    openToContribute: true,
+  },
+  {
     title: "E-Commerce Backend Microservices",
     description:
       "A microservices-based e-commerce backend built in Java — independently deployable services for the core shopping flow, designed for scalability and clean service boundaries.",
@@ -100,6 +141,7 @@ export const PROJECTS = [
     repo: "https://github.com/codewithuv/E-Commerce-Backend-Microservices-",
     link: "https://github.com/codewithuv/E-Commerce-Backend-Microservices-",
     accent: "gold",
+    openToContribute: true,
   },
   {
     title: "IntelliDoc OCR Extraction",
@@ -109,6 +151,7 @@ export const PROJECTS = [
     repo: "https://github.com/codewithuv/intellidoc-ocr-extraction",
     link: "https://github.com/codewithuv/intellidoc-ocr-extraction",
     accent: "ice",
+    openToContribute: true,
   },
   {
     title: "Embedding Grounding PoC",
@@ -118,6 +161,7 @@ export const PROJECTS = [
     repo: "https://github.com/codewithuv/embedding-grounding-poc",
     link: "https://github.com/codewithuv/embedding-grounding-poc",
     accent: "gold",
+    openToContribute: true,
   },
   {
     title: "Hospital Management System",
@@ -127,6 +171,7 @@ export const PROJECTS = [
     repo: "https://github.com/codewithuv/Hospital-management-system",
     link: "https://github.com/codewithuv/Hospital-management-system",
     accent: "ice",
+    openToContribute: true,
   },
   {
     title: "Todo List App",
@@ -136,6 +181,7 @@ export const PROJECTS = [
     repo: "https://github.com/codewithuv/Todo-List-app-",
     link: "https://todo-list-app-seven-delta.vercel.app",
     accent: "gold",
+    openToContribute: true,
   },
   {
     title: "ML Projects (CODSOFT)",
@@ -145,6 +191,7 @@ export const PROJECTS = [
     repo: "https://github.com/codewithuv/CODSOFT1",
     link: "https://github.com/codewithuv?tab=repositories",
     accent: "ice",
+    openToContribute: true,
   },
 ];
 
