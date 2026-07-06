@@ -9,8 +9,7 @@ export const PROFILE = {
   roles: [
     "Full-Stack Engineer",
     "Software Developer",
-    "React Specialist",
-    "API Architect",
+    "Backend Specialist",
   ],
   tagline:
     "I design and build end-to-end web products — from pixel-perfect interfaces to resilient backend systems that scale.",
@@ -54,10 +53,8 @@ export const SKILLS = [
       "React",
       "Next.js",
       "TypeScript",
-      "Three.js / R3F",
       "Tailwind CSS",
       "Redux / Zustand",
-      "Framer Motion",
     ],
   },
   {
@@ -67,18 +64,17 @@ export const SKILLS = [
       "Express",
       "NestJS",
       "Python / FastAPI",
-      "GraphQL",
       "REST APIs",
       "WebSockets",
     ],
   },
   {
     group: "Data & Storage",
-    items: ["PostgreSQL", "MongoDB", "Redis", "Prisma", "Elasticsearch"],
+    items: ["PostgreSQL", "MongoDB", "Redis"],
   },
   {
     group: "DevOps & Cloud",
-    items: ["Docker", "AWS", "CI/CD", "Kubernetes", "Nginx", "Vercel", "GitHub Actions"],
+    items: ["Docker", "AWS", "CI/CD", "Kubernetes", "Vercel", "GitHub Actions"],
   },
 ];
 
