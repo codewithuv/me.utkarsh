@@ -1,7 +1,8 @@
-import { useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Float, Preload } from "@react-three/drei";
 import * as THREE from "three";
+import { usePrefersReducedMotion } from "../../hooks";
 
 /* Animated particle wave floor */
 function WaveField() {
@@ -167,18 +168,34 @@ function CameraRig() {
 }
 
 export default function HeroScene() {
+  const wrap = useRef(null);
+  const [visible, setVisible] = useState(true);
+  const reduced = usePrefersReducedMotion();
+
+  // Stop rendering when the hero is scrolled away — saves battery and GPU
+  useEffect(() => {
+    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), {
+      threshold: 0,
+    });
+    if (wrap.current) io.observe(wrap.current);
+    return () => io.disconnect();
+  }, []);
+
+  const frameloop = reduced ? "demand" : visible ? "always" : "never";
+
   return (
-    <div className="hero-canvas">
+    <div className="hero-canvas" ref={wrap} aria-hidden="true">
       <Canvas
         camera={{ position: [0, 0, 11], fov: 60 }}
-        dpr={[1, 2]}
-        gl={{ antialias: true, alpha: true }}
+        dpr={[1, 1.75]}
+        frameloop={frameloop}
+        gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
       >
-        <fogExp2 attach="fog" args={["#0c101f", 0.055]} />
+        <fogExp2 attach="fog" args={["#0b0f1c", 0.055]} />
         <WaveField />
         <Core position={[3.4, 0.6, 0]} />
         <Drift />
-        <CameraRig />
+        {!reduced && <CameraRig />}
         <Preload all />
       </Canvas>
     </div>
