@@ -21,7 +21,7 @@ export const PROFILE = {
   // Drop your résumé at public/resume.pdf — the buttons appear automatically.
   resumeUrl: "/resume.pdf",
   photoUrl: "/profile.jpg",
-  siteUrl: "", // e.g. "https://utkarsh.dev" once deployed (used for share links)
+  siteUrl: "https://utkarsh-gupta-smoky.vercel.app",
 };
 
 export const SOCIALS = [
