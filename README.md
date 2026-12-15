@@ -22,7 +22,7 @@ src/constants/index.js
 ```
 
 Change `PROFILE` (name, roles, tagline, email), `SOCIALS`, `ABOUT`,
-`SKILLS`, `PROJECTS`, and `EXPERIENCE` — the UI updates automatically.
+`SKILLS`, `PROJECTS` and `JOURNEY` — the UI updates automatically.
 Also update the `<title>` in `index.html`.
 
 ## Project structure
@@ -42,7 +42,8 @@ src/
     ├── About.jsx
     ├── Skills.jsx
     ├── Projects.jsx
-    ├── Experience.jsx
+    ├── Journey.jsx            # year-by-year timeline
+    ├── CommandPalette.jsx     # ⌘K quick navigation
     ├── Contact.jsx
     └── Footer.jsx
 ```
